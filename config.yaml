@@ -1,2 +1,2 @@
 routes:
-  /delete: '@itrocks/delete'
+  /delete: .
